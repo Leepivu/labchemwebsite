@@ -16,3 +16,46 @@
 
 .btn-outline-labchem { color: var(--labchem); border-color: var(--labchem); }
 .btn-outline-labchem:hover, .btn-outline-labchem:focus { color: #fff; background-color: var(--labchem); border-color: var(--labchem); }
+
+/* Home / landing page */
+.home-page { color: #252525; }
+.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 28%);
+  gap: 1.5rem;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  border: 2px solid #8c9a9d;
+  border-radius: .65rem;
+  background: #e7f0f1;
+}
+.home-hero h1 { color: #174f58; font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 700; margin-bottom: .5rem; }
+.home-hero p { color: #343f41; margin-bottom: 1rem; }
+.home-hero-image {
+  display: block;
+  width: 100%;
+  height: 155px;
+  min-height: 155px;
+  object-fit: cover;
+  object-position: center 55%;
+  border: 1px solid #9aa3a5;
+  border-radius: .25rem;
+  background: #f7f8f8;
+}
+.home-feature { border: 1px solid #999; border-radius: .5rem; background: #fff; padding: 1rem; }
+.home-feature h2 { font-size: 1rem; font-weight: 700; margin: 0 0 .2rem; }
+.home-feature p { font-size: .875rem; color: #555; }
+.home-feature .home-feature-description { margin: 0; color: #777; }
+.home-icon-placeholder {
+  width: 46px; height: 46px; flex: 0 0 46px;
+  border: 1px solid #aaa; border-radius: .2rem;
+  background-color: #f7f8f8;
+  background-image: linear-gradient(to top left, transparent calc(50% - 1px), #d0d5d6 50%, transparent calc(50% + 1px)), linear-gradient(to bottom left, transparent calc(50% - 1px), #d0d5d6 50%, transparent calc(50% + 1px));
+}
+.home-step { min-height: 58px; display: flex; align-items: center; padding: .8rem 1rem; border: 1px solid #999; border-radius: .45rem; background: #fff; }
+.home-cta { padding: 1rem 1.25rem; border: 1px solid #8c9a9d; border-radius: .5rem; background: #e7f0f1; }
+.home-cta h2 { color: #174f58; font-weight: 700; }
+@media (max-width: 767.98px) {
+  .home-hero { grid-template-columns: 1fr; padding: 1.25rem; }
+  .home-hero-image { height: 180px; min-height: 180px; }
+}

@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>Home | LabChem Supply</title>
+
+  <link rel="stylesheet" href="lib/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100 bg-body-tertiary home-page">
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-labchem shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="home.html">
+        &#9879; LabChem Supply
+      </a>
+
+      <div class="navbar-nav ms-auto flex-row gap-3 align-items-center">
+        <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+        <a class="nav-link" href="index.html">Log in</a>
+        <a class="btn btn-light btn-sm fw-semibold" href="signup.html">Sign up</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main content -->
+  <main class="container py-3 py-md-4 flex-grow-1">
+
+    <!-- Hero section -->
+    <section class="home-hero mb-4" aria-labelledby="hero-title">
+
+      <div class="home-hero-copy">
+        <h1 id="hero-title">
+          Laboratory &amp; educational chemicals
+        </h1>
+
+        <p>
+          Low-hazard reagents, solutions and consumables for schools and universities.
+          <br class="d-none d-md-block">
+          Order online, with clear safety information for every product.
+        </p>
+
+        <div class="d-flex flex-wrap gap-2">
+          <a class="btn btn-labchem" href="shop.html" id="browse-shop">
+            Browse the shop
+          </a>
+
+          <a class="btn btn-outline-labchem bg-white"
+             href="signup.html" id="create-account">
+            Create account
+          </a>
+        </div>
+      </div>
+
+      <img
+        class="home-hero-image"
+        src="assets/images/lab-hero.jpg"
+        alt="Laboratory glassware and chemical supplies"
+        width="680"
+        height="383"
+        fetchpriority="high"
+      >
+
+    </section>
+
+    <!-- Feature cards -->
+    <section class="row g-3 mb-4" aria-label="Our features">
+
+      <!-- Low-hazard range -->
+      <div class="col-md-4">
+        <article class="home-feature h-100">
+
+          <div class="d-flex align-items-center gap-3 mb-3">
+
+            <img
+              src="assets/images/low-hazard.jpg"
+              alt="Chemical reagent bottles"
+              width="46"
+              height="46"
+              style="width:46px;height:46px;object-fit:cover;border:1px solid #aaa;border-radius:3px;"
+            >
+
+            <div>
+              <h2>Low-hazard range</h2>
+              <p class="mb-0">Salts, dilute acids, buffers</p>
+            </div>
+
+          </div>
+
+          <p class="home-feature-description">
+            A selection of laboratory chemicals suitable for educational use.
+          </p>
+
+        </article>
+      </div>
+
+      <!-- Safety first -->
+      <div class="col-md-4">
+        <article class="home-feature h-100">
+
+          <div class="d-flex align-items-center gap-3 mb-3">
+
+            <img
+              src="assets/images/safety.jpg"
+              alt="Laboratory safety goggles and protective equipment"
+              width="46"
+              height="46"
+              style="width:46px;height:46px;object-fit:cover;border:1px solid #aaa;border-radius:3px;"
+            >
+
+            <div>
+              <h2>Safety first</h2>
+              <p class="mb-0">Hazard labels and notes</p>
+            </div>
+
+          </div>
+
+          <p class="home-feature-description">
+            Clear product safety information to help customers make informed choices.
+          </p>
+
+        </article>
+      </div>
+
+      <!-- For schools -->
+      <div class="col-md-4">
+        <article class="home-feature h-100">
+
+          <div class="d-flex align-items-center gap-3 mb-3">
+
+            <img
+              src="assets/images/schools.jpg"
+              alt="University chemistry teaching laboratory"
+              width="46"
+              height="46"
+              style="width:46px;height:46px;object-fit:cover;border:1px solid #aaa;border-radius:3px;"
+            >
+
+            <div>
+              <h2>For schools</h2>
+              <p class="mb-0">Verified institution accounts</p>
+            </div>
+
+          </div>
+
+          <p class="home-feature-description">
+            Supporting schools and universities with educational laboratory supplies.
+          </p>
+
+        </article>
+      </div>
+
+    </section>
+
+    <!-- How it works -->
+    <section class="mb-4" aria-labelledby="how-title">
+
+      <h2 id="how-title" class="h4 fw-bold mb-2">
+        How it works
+      </h2>
+
+      <div class="row g-3">
+
+        <div class="col-md-4">
+          <div class="home-step">
+            1&nbsp; Register or log in
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="home-step">
+            2&nbsp; Browse and add to cart
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="home-step">
+            3&nbsp; Check out and track orders
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="home-cta d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+
+      <h2 class="h5 mb-0" id="cta-message">
+        Ready to order? Log in or create a free account
+      </h2>
+
+      <div class="d-flex gap-2 flex-wrap">
+
+        <a class="btn btn-outline-labchem bg-white"
+           href="index.html" id="cta-login">
+          Log in
+        </a>
+
+        <a class="btn btn-labchem"
+           href="signup.html" id="cta-signup">
+          Sign up
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-dark py-3 mt-auto">
+    <div class="container small text-center text-white-50">
+      &copy; <span id="current-year"></span> LabChem Supply
+      &middot; Laboratory and educational chemicals
+      &middot; Student project, Unit 13
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="lib/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/home.js"></script>
+
+</body>
+</html>
