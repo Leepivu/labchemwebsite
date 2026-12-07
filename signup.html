@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>Sign up | LabChem Supply</title>
+  <link rel="stylesheet" href="lib/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100 bg-body-tertiary">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-labchem shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">&#9879; LabChem Supply</a>
+      <div class="navbar-nav ms-auto flex-row gap-3">
+        <a class="nav-link" href="index.html">Log in</a>
+        <a class="nav-link active" aria-current="page" href="signup.html">Sign up</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4 flex-grow-1">
+    <div id="flash-messages" aria-live="polite"></div>
+    <div class="card auth-card mx-auto shadow-sm">
+      <div class="card-body p-4">
+        <h1 class="h3 mb-1">Create an account</h1>
+        <p class="text-body-secondary">Buy laboratory and educational chemicals online.</p>
+        <div id="form-errors" aria-live="polite"></div>
+        <form id="signup-form" class="needs-validation" novalidate>
+          <div class="mb-3">
+            <label for="full_name" class="form-label">Full name</label>
+            <input type="text" class="form-control" id="full_name" name="full_name"
+                   minlength="2" maxlength="100" autocomplete="name" required>
+            <div class="invalid-feedback">Enter your full name.</div>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" name="email"
+                   maxlength="150" autocomplete="email" required>
+            <div class="invalid-feedback">Enter a valid email address.</div>
+          </div>
+          <div class="mb-3">
+            <label for="institution" class="form-label">School / institution
+              <span class="text-body-secondary">(optional)</span>
+            </label>
+            <input type="text" class="form-control" id="institution" name="institution" maxlength="150">
+            <div class="form-text">An admin can verify institution accounts so they can buy moderate-hazard chemicals.</div>
+          </div>
+          <div class="mb-3">
+            <label for="phone" class="form-label">Phone
+              <span class="text-body-secondary">(optional)</span>
+            </label>
+            <input type="tel" class="form-control" id="phone" name="phone" maxlength="20" autocomplete="tel">
+          </div>
+          <div class="mb-3">
+            <label for="password" class="form-label">Password</label>
+            <input type="password" class="form-control" id="password" name="password"
+                   minlength="8" pattern="(?=.*[A-Za-z])(?=.*\d).{8,}"
+                   autocomplete="new-password" required>
+            <div class="invalid-feedback">At least 8 characters, with letters and numbers.</div>
+          </div>
+          <div class="mb-3">
+            <label for="confirm_password" class="form-label">Confirm password</label>
+            <input type="password" class="form-control" id="confirm_password" name="confirm_password"
+                   autocomplete="new-password" required>
+            <div class="invalid-feedback">The passwords must match.</div>
+          </div>
+          <button class="btn btn-labchem w-100" type="submit">Sign up</button>
+        </form>
+        <p class="text-center mt-3 mb-0">Already registered? <a href="index.html">Log in</a></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark py-3 mt-auto">
+    <div class="container small text-center text-white-50">
+      &copy; <span id="current-year"></span> LabChem Supply &middot;
+      Laboratory and educational chemicals. Student project for Unit 13:
+      Website Design &amp; Development.
+    </div>
+  </footer>
+
+  <script src="lib/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

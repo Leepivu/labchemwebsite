@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>Contact us | LabChem Supply</title>
+  <link rel="stylesheet" href="lib/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100 bg-body-tertiary">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-labchem shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">&#9879; LabChem Supply</a>
+      <div class="navbar-nav ms-auto flex-row gap-3">
+        <a class="nav-link" href="shop.html">Shop</a>
+        <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+        <a class="nav-link" href="index.html">Log in</a>
+      </div>
+    </div>
+  </nav>
+  <main class="container py-4 flex-grow-1">
+    <div class="row g-4 justify-content-center">
+      <div class="col-lg-5">
+        <div class="hero p-4 h-100">
+          <h1 class="h2">Contact LabChem Supply</h1>
+          <p class="mb-4">Questions about an order, product specification or laboratory safety information? Send our team a message.</p>
+          <h2 class="h5">Before you contact us</h2>
+          <ul class="mb-0">
+            <li>Include the product name or order number when relevant.</li>
+            <li>For chemical handling, always follow the product safety notes and your institution's procedures.</li>
+            <li>Do not use this demonstration form for emergencies.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-7">
+        <div class="card shadow-sm">
+          <div class="card-body p-4">
+            <h2 class="h4">Send us a message</h2>
+            <p class="text-body-secondary">Complete the fields below and we will show a confirmation.</p>
+            <div id="contact-feedback" aria-live="polite"></div>
+            <form id="contact-form" class="needs-validation" novalidate>
+              <div class="mb-3">
+                <label for="contact-name" class="form-label">Your name</label>
+                <input class="form-control" id="contact-name" name="name" minlength="2" maxlength="100" autocomplete="name" required>
+                <div class="invalid-feedback">Enter your name (at least 2 characters).</div>
+              </div>
+              <div class="mb-3">
+                <label for="contact-email" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="contact-email" name="email" maxlength="150" autocomplete="email" required>
+                <div class="invalid-feedback">Enter a valid email address.</div>
+              </div>
+              <div class="mb-3">
+                <label for="contact-subject" class="form-label">Subject</label>
+                <select class="form-select" id="contact-subject" name="subject" required>
+                  <option value="" selected disabled>Select a subject</option>
+                  <option>Product information</option>
+                  <option>Order enquiry</option>
+                  <option>Account support</option>
+                  <option>Safety information</option>
+                  <option>Other</option>
+                </select>
+                <div class="invalid-feedback">Choose a subject.</div>
+              </div>
+              <div class="mb-3">
+                <label for="contact-message" class="form-label">Message</label>
+                <textarea class="form-control" id="contact-message" name="message" rows="5" minlength="10" maxlength="2000" required></textarea>
+                <div class="form-text">10–2,000 characters.</div>
+                <div class="invalid-feedback">Enter a message of at least 10 characters.</div>
+              </div>
+              <button class="btn btn-labchem" type="submit">Submit message</button>
+            </form>
+            <p class="small text-body-secondary mt-3 mb-0">Demonstration only: this front-end form validates your message but does not send or store it on a server.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="bg-dark py-3 mt-auto">
+    <div class="container small text-center text-white-50">&copy; <span id="current-year"></span> LabChem Supply &middot; Laboratory and educational chemicals. Student project for Unit 13: Website Design &amp; Development.</div>
+  </footer>
+  <script src="lib/bootstrap.bundle.min.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

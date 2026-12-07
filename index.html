@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <title>Log in | LabChem Supply</title>
+  <link rel="stylesheet" href="lib/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="d-flex flex-column min-vh-100 bg-body-tertiary">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-labchem shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">&#9879; LabChem Supply</a>
+      <div class="navbar-nav ms-auto flex-row gap-3">
+        <a class="nav-link active" aria-current="page" href="index.html">Log in</a>
+        <a class="nav-link" href="signup.html">Sign up</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4 flex-grow-1">
+    <div id="flash-messages" aria-live="polite"></div>
+    <div class="card auth-card mx-auto shadow-sm">
+      <div class="card-body p-4">
+        <h1 class="h3 mb-1">Log in</h1>
+        <p class="text-body-secondary">Welcome back to LabChem Supply.</p>
+        <div id="form-errors" aria-live="polite"></div>
+        <form id="login-form" class="needs-validation" novalidate>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" name="email" autocomplete="username" required autofocus>
+            <div class="invalid-feedback">Enter a valid email address.</div>
+          </div>
+          <div class="mb-3">
+            <label for="password" class="form-label">Password</label>
+            <input type="password" class="form-control" id="password" name="password" autocomplete="current-password" required>
+            <div class="invalid-feedback">Enter your password.</div>
+          </div>
+          <button class="btn btn-labchem w-100" type="submit">Log in</button>
+        </form>
+        <p class="text-center mt-3 mb-0">No account yet? <a href="signup.html">Sign up</a></p>
+        <hr>
+        <p class="small text-body-secondary mb-0">Demo accounts:
+          <code>admin@labchem.local</code> / Admin@123,
+          <code>school@labchem.local</code> / School@123,
+          <code>user@labchem.local</code> / User@123
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-dark py-3 mt-auto">
+    <div class="container small text-center text-white-50">
+      &copy; <span id="current-year"></span> LabChem Supply &middot;
+      Laboratory and educational chemicals. Student project for Unit 13:
+      Website Design &amp; Development.
+    </div>
+  </footer>
+
+  <script src="lib/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
